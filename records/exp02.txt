@@ -1,0 +1,595 @@
+scikit-learn 1.9.1
+3.13.14 2.5.3 3.0.5 12.3.0
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    0           5             3
+Sex            0    0          10             2
+Age           75   82          70            67
+SibSp          0    0           7             7
+Parch          0    2           8             6
+Fare           0    3         161           159
+Cabin        277  277          71            71
+Embarked       0    1           7             3
+          raw_na  na  raw_unique  valid_unique
+Pclass         0   1           5             3
+Sex            0   0           2             2
+Age           15  16          42            41
+SibSp          0   1           7             6
+Parch          0   1           6             5
+Fare           0   3          62            60
+Cabin         69  69          20            20
+Embarked       0   2           6             3
+Age Sex     Pclass
+female  1         30.0
+        2         29.5
+        3         24.5
+male    1         36.0
+        2         29.0
+        3         24.0
+Name: fill, dtype: float64 28.0
+Fare Pclass
+1    55.4500
+2    13.0000
+3     8.1125
+Name: fill, dtype: float64 14.5
+Cabin
+C    23
+B    21
+E    13
+D    12
+F     5
+A     4
+G     1
+Name: count, dtype: int64
+[28.19053371  2.9629662   0.52808989  0.39606742] [12.17346361  0.9483608   1.12269627  0.87273703]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       277
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          69
+SibSp         7
+Parch         6
+Fare        160
+Cabin        71
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    277
+C           23
+B           21
+E           13
+D           12
+Other       10
+Name: count, dtype: int64
+Pclass       0
+Sex          0
+Age          0
+SibSp        0
+Parch        0
+Fare         0
+Cabin       69
+Embarked     0
+Deck         0
+dtype: int64 Pclass       3
+Sex          2
+Age         42
+SibSp        6
+Parch        5
+Fare        62
+Cabin       20
+Embarked     3
+Deck         6
+dtype: int64 Deck
+Missing    69
+B           5
+E           5
+Other       4
+C           4
+D           2
+Name: count, dtype: int64
+fold 1 [55 34] ['B', 'C', 'D', 'E'] (356, 25) [69 69 67 70]
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    1           6             3
+Sex            0    0           9             2
+Age           68   74          69            66
+SibSp          0    1           8             7
+Parch          0    3           8             6
+Fare           0    4         167           165
+Cabin        276  276          72            72
+Embarked       0    3           7             3
+          raw_na  na  raw_unique  valid_unique
+Pclass         0   0           4             3
+Sex            0   0           4             2
+Age           22  24          40            38
+SibSp          0   0           5             5
+Parch          0   0           6             6
+Fare           0   2          67            65
+Cabin         70  70          19            19
+Embarked       0   0           5             3
+Age Sex     Pclass
+female  1.0       33.0
+        2.0       29.0
+        3.0       21.0
+male    1.0       36.0
+        2.0       30.5
+        3.0       24.0
+Name: fill, dtype: float64 28.0
+Fare Pclass
+1.0    53.10000
+2.0    13.00000
+3.0     8.20625
+Name: fill, dtype: float64 14.5
+Cabin
+C    23
+B    16
+E    15
+D    13
+A     6
+F     5
+G     2
+Name: count, dtype: int64
+[27.61351124  2.95947827  0.54213483  0.36797753] [12.55754209  0.91025344  1.15190119  0.77676031]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       276
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          66
+SibSp         7
+Parch         6
+Fare        166
+Cabin        72
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    276
+C           23
+B           16
+E           15
+Other       13
+D           13
+Name: count, dtype: int64
+Pclass       0
+Sex          0
+Age          0
+SibSp        0
+Parch        0
+Fare         0
+Cabin       70
+Embarked     0
+Deck         0
+dtype: int64 Pclass       3
+Sex          2
+Age         39
+SibSp        5
+Parch        6
+Fare        66
+Cabin       19
+Embarked     3
+Deck         6
+dtype: int64 Deck
+Missing    70
+B          10
+C           4
+E           3
+Other       1
+D           1
+Name: count, dtype: int64
+fold 2 [55 34] ['B', 'C', 'D', 'E'] (356, 25) [63 63 66 69]
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    1           6             3
+Sex            0    0           9             2
+Age           67   74          73            70
+SibSp          0    1           8             7
+Parch          0    2           9             7
+Fare           0    5         168           166
+Cabin        273  273          77            77
+Embarked       0    3           7             3
+          raw_na  na  raw_unique  valid_unique
+Pclass         0   0           3             3
+Sex            0   0           5             2
+Age           23  24          37            36
+SibSp          0   0           5             5
+Parch          0   1           4             3
+Fare           0   1          61            60
+Cabin         73  73          16            16
+Embarked       0   0           3             3
+Age Sex     Pclass
+female  1.0       31.0
+        2.0       30.0
+        3.0       23.5
+male    1.0       36.0
+        2.0       28.5
+        3.0       24.0
+Name: fill, dtype: float64 28.0
+Fare Pclass
+1.0    57.00
+2.0    13.00
+3.0     8.05
+Name: fill, dtype: float64 14.5
+Cabin
+C    24
+B    24
+E    13
+D    11
+A     5
+F     4
+G     2
+Name: count, dtype: int64
+[28.44404494  2.96940165  0.51966292  0.38483146] [12.47191528  0.94943362  1.11282407  0.88729815]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       273
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          71
+SibSp         7
+Parch         7
+Fare        166
+Cabin        77
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    273
+C           24
+B           24
+E           13
+Other       11
+D           11
+Name: count, dtype: int64
+Pclass       0
+Sex          0
+Age          0
+SibSp        0
+Parch        0
+Fare         0
+Cabin       73
+Embarked     0
+Deck         0
+dtype: int64 Pclass       3
+Sex          2
+Age         37
+SibSp        5
+Parch        3
+Fare        60
+Cabin       16
+Embarked     3
+Deck         6
+dtype: int64 Deck
+Missing    73
+E           5
+C           3
+Other       3
+D           3
+B           2
+Name: count, dtype: int64
+fold 3 [55 34] ['B', 'C', 'D', 'E'] (356, 25) [72 67 68 69]
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    1           6             3
+Sex            0    0           7             2
+Age           74   79          71            69
+SibSp          0    1           8             7
+Parch          0    3           9             7
+Fare           0    6         166           164
+Cabin        277  277          73            73
+Embarked       0    2           7             3
+          raw_na  na  raw_unique  valid_unique
+Pclass         0   0           3             3
+Sex            0   0           6             2
+Age           16  19          34            32
+SibSp          0   0           5             5
+Parch          0   0           3             3
+Fare           0   0          61            61
+Cabin         69  69          19            19
+Embarked       0   1           7             3
+Age Sex     Pclass
+female  1.0       34.0
+        2.0       29.0
+        3.0       23.0
+male    1.0       39.0
+        2.0       29.0
+        3.0       24.0
+Name: fill, dtype: float64 29.0
+Fare Pclass
+1.0    54.05
+2.0    13.00
+3.0     8.05
+Name: fill, dtype: float64 15.3729
+Cabin
+C    22
+B    22
+E    15
+D     9
+A     6
+F     3
+G     2
+Name: count, dtype: int64
+[28.32418539  2.97030144  0.5505618   0.41011236] [12.61888032  0.92025825  1.09914406  0.899631  ]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       277
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          69
+SibSp         7
+Parch         7
+Fare        165
+Cabin        73
+Embarked      3
+Deck          5
+dtype: int64 Deck
+Missing    277
+C           22
+B           22
+Other       20
+E           15
+Name: count, dtype: int64
+Pclass       0
+Sex          0
+Age          0
+SibSp        0
+Parch        0
+Fare         0
+Cabin       69
+Embarked     0
+Deck         0
+dtype: int64 Pclass       3
+Sex          2
+Age         33
+SibSp        5
+Parch        3
+Fare        61
+Cabin       19
+Embarked     3
+Deck         5
+dtype: int64 Deck
+Missing    69
+Other       8
+C           5
+B           4
+E           3
+Name: count, dtype: int64
+fold 4 [55 34] ['B', 'C', 'E'] (356, 24) [76 75 76 75]
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    1           5             3
+Sex            0    0          10             2
+Age           76   83          67            64
+SibSp          0    1           8             7
+Parch          0    2           8             7
+Fare           0    6         162           160
+Cabin        281  281          71            71
+Embarked       0    3           7             3
+          raw_na  na  raw_unique  valid_unique
+Pclass         0   0           4             3
+Sex            0   0           4             2
+Age           14  15          43            42
+SibSp          0   0           7             7
+Parch          0   1           6             5
+Fare           0   0          69            69
+Cabin         65  65          23            23
+Embarked       0   0           4             3
+Age Sex     Pclass
+female  1.0       33.0
+        2.0       29.5
+        3.0       22.0
+male    1.0       36.0
+        2.0       30.0
+        3.0       24.0
+Name: fill, dtype: float64 28.0
+Fare Pclass
+1.0    56.4146
+2.0    13.0000
+3.0     8.3000
+Name: fill, dtype: float64 14.12915
+Cabin
+B    21
+C    16
+E    16
+D    11
+A     7
+F     3
+G     1
+Name: count, dtype: int64
+[27.79890449  2.92417002  0.5         0.3511236 ] [12.38759391  0.95333008  0.99859452  0.80222575]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       281
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          65
+SibSp         7
+Parch         7
+Fare        161
+Cabin        71
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    281
+B           21
+C           16
+E           16
+Other       11
+D           11
+Name: count, dtype: int64
+Pclass       0
+Sex          0
+Age          0
+SibSp        0
+Parch        0
+Fare         0
+Cabin       65
+Embarked     0
+Deck         0
+dtype: int64 Pclass       3
+Sex          2
+Age         43
+SibSp        7
+Parch        5
+Fare        69
+Cabin       23
+Embarked     3
+Deck         6
+dtype: int64 Deck
+Missing    65
+C          11
+B           5
+D           3
+Other       3
+E           2
+Name: count, dtype: int64
+fold 5 [54 35] ['B', 'C', 'D', 'E'] (356, 25) [69 70 69 72]
+folds (%) [[77.53 77.53 75.28 78.65]
+ [70.79 70.79 74.16 77.53]
+ [80.9  75.28 76.4  77.53]
+ [85.39 84.27 85.39 84.27]
+ [77.53 78.65 77.53 80.9 ]]
+means, sample SD, selected k [78.42696629 77.30337079 77.75280899 79.7752809 ] [5.35331652 4.92334883 4.45204781 2.8646177 ] 11
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    1           6             3
+Sex            0    0          10             2
+Age           90   98          75            72
+SibSp          0    1           8             7
+Parch          0    3           9             7
+Fare           0    6         187           185
+Cabin        346  346          89            89
+Embarked       0    3           7             3
+          raw_na   na  raw_unique  valid_unique
+Pclass         0    4           7             3
+Sex            0    0          10             2
+Age           97  104          80            77
+SibSp          0    2           9             7
+Parch          0    3           9             6
+Fare           0    7         180           177
+Cabin        341  342          88            87
+Embarked       2    4           9             3
+Age Sex     Pclass
+female  1.0       32.0
+        2.0       29.5
+        3.0       22.5
+male    1.0       36.5
+        2.0       29.5
+        3.0       24.0
+Name: fill, dtype: float64 28.0
+Fare Pclass
+1.0    55.67085
+2.0    13.00000
+3.0     8.05000
+Name: fill, dtype: float64 14.5
+Cabin
+C    27
+B    26
+E    18
+D    14
+A     7
+F     5
+G     2
+Name: count, dtype: int64
+[28.05373034  2.9572108   0.52808989  0.38202247] [12.4448397   0.93672644  1.09841446  0.84939659]
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       346
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          75
+SibSp         7
+Parch         7
+Fare        186
+Cabin        89
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    346
+C           27
+B           26
+E           18
+Other       14
+D           14
+Name: count, dtype: int64
+Pclass        0
+Sex           0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Cabin       342
+Embarked      0
+Deck          0
+dtype: int64 Pclass        3
+Sex           2
+Age          79
+SibSp         7
+Parch         6
+Fare        177
+Cabin        87
+Embarked      3
+Deck          6
+dtype: int64 Deck
+Missing    342
+C           32
+B           21
+Other       19
+D           19
+E           13
+Name: count, dtype: int64
+3 median seconds 0.017325200140476227
+5 median seconds 0.017544000409543514
+7 median seconds 0.017430800013244152
+11 median seconds 0.017299099825322628
+0.1 0.9146067415730337 [0.64379286 0.53971647 0.36264213 0.22910099] increases 176
+0.01 0.8359550561797753 [0.64379286 0.62616793 0.44892737 0.36417457] increases 0
+0.001 0.8 [0.64379286 0.64188064 0.57785941 0.44890562] increases 0
+0.0001 0.7123595505617978 [0.64379286 0.64360008 0.6345657  0.57783417] increases 0
+3 352 0.7892376681614349 [[237  38]
+ [ 56 115]]
+5 364 0.8161434977578476 [[250  25]
+ [ 57 114]]
+7 365 0.8183856502242153 [[248  27]
+ [ 54 117]]
+11 364 0.8161434977578476 [[251  24]
+ [ 58 113]]
+0.1 358 0.8026905829596412 [[252  23]
+ [ 65 106]]
+0.01 360 0.8071748878923767 [[247  28]
+ [ 58 113]]
+0.001 355 0.7959641255605381 [[243  32]
+ [ 59 112]]
+0.0001 315 0.7062780269058296 [[263  12]
+ [119  52]]
+paired 7 [ 65  16  21 344]
+paired 11 [ 64  18  22 342]
